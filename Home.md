@@ -12,6 +12,9 @@ Plenty of A* implementation already exists, written in [JS](https://github.com/b
 
 However, all of them suffer from the same reasons:
 * sequential execution
-* they're not generic (accepting _graphs_ only) 
-* they're enforcing graph precomputation
+* lack of genericity 
+* imposition of graph precomputation
  
+That's why we've decided to create alternative implementation in Go. We'd like to try out:
+* [Goroutines/Channels](https://www.golang-book.com/books/intro/10), to make it concurrent
+
