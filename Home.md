@@ -17,4 +17,4 @@ However, all of them suffer from the same reasons:
  
 That's why we've decided to create alternative implementation in Go. We'd like to try out:
 * [Goroutines/Channels](https://www.golang-book.com/books/intro/10), to make it concurrent
-
+* on-demand state computation
