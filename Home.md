@@ -6,3 +6,12 @@
 As per [wiki](https://en.wikipedia.org/wiki/A*_search_algorithm):
 > A* is an informed search algorithm, or a best-first search, meaning that it solves problems by searching among all possible paths to the solution (goal) for the one that incurs the smallest cost (least distance travelled, shortest time, etc.), and among these paths it first considers the ones that appear to lead most quickly to the solution. It is formulated in terms of weighted graphs: starting from a specific node of a graph, it constructs a tree of paths starting from that node, expanding paths one step at a time, until one of its paths ends at the predetermined goal node.
  
+## Why have you decided to create another implementation ?
+
+Plenty of A* implementation already exists, written in [JS](https://github.com/bgrins/javascript-astar), [C](https://github.com/BigZaphod/AStar), [Lua](https://github.com/lattejed/a-star-lua), to name just a few. 
+
+However, all of them suffer from the same reasons:
+* sequential execution
+* they're not generic (accepting _graphs_ only) 
+* they're enforcing graph precomputation
+ 
